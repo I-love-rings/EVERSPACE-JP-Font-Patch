@@ -1,0 +1,7 @@
+# ビルド成果物
+配布用/
+__pycache__/
+*.pyc
+*.tmp
+# ゲームの pak のファイル一覧（調査用、tools/pak.py で再生成できる）
+tools/filelist.txt

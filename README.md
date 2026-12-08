@@ -1,6 +1,6 @@
 # EVERSPACE 日本語フォント変更パッチ（BIZ UDPGothic）
 
-Steam 版「EVERSPACE」（UE 4.20、公式に日本語対応）の日本語の文字を、OFL 版 BIZ UDPGothic で表示する非公式パッチ。
+PC 版「EVERSPACE」（Steam 版）の日本語の文字を、OFL 版 BIZ UDPGothic で表示する非公式パッチです。ゲームはもともと日本語に対応しており（UE 4.20）、このパッチはフォントだけを変えます。
 
 ![元のフォント（左）と BIZ UDPGothic（右）](docs/compare.png)
 

@@ -1,7 +1,7 @@
 EVERSPACE 日本語フォント変更パッチ（BIZ UDPゴシック）（非公式）
 ==============================================================
 
-Steam 版「EVERSPACE」で、日本語の文字を BIZ UDPゴシック（BIZ UDPGothic）で表示する
+PC 版「EVERSPACE」（Steam 版）で、日本語の文字を BIZ UDPゴシック（BIZ UDPGothic）で表示する
 非公式パッチです。ゲームはもともと日本語に対応しており、このパッチはフォントだけを変えます。
 Steam 版 v1.3.5（Encounters 導入済み）で動作を確認しています。
 

@@ -49,7 +49,7 @@ def main():
     if r.returncode != 0:
         sys.exit(r.stdout.decode('cp932', 'replace') + r.stderr.decode('cp932', 'replace'))
 
-    with open(os.path.join(out, 'アンインストール.bat'), 'w', encoding='cp932', newline='\r\n') as f:
+    with open(os.path.join(out, 'アンインストール.bat'), 'w', encoding='cp932', newline='') as f:
         f.write('@echo off\r\n"%~dp0EVERSPACE_JPFont_Patch.exe" /u\r\n')
     with open(os.path.join(ROOT, 'EVERSPACE_JPFont.ini'), encoding='utf-8') as f:
         ini = f.read()
